@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # FIAP Cloud Games - Microsservico de Usuarios (Fase 4)
 
 Microsservico responsavel pelo ciclo de vida de usuarios da plataforma FIAP Cloud Games: cadastro, autenticacao, autorizacao, recuperacao de conta e publicacao de eventos de dominio para os demais servicos em arquitetura orientada a eventos na AWS.
